@@ -47,6 +47,7 @@ h2{font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:.9
 .stat b{color:#fff}
 .stat span{color:#c6d3e4}
 .stat--acc b{color:var(--acc-l)}
+.nx{font-style:normal;margin-left:.09em} /* «2–4»: тире не слипается с четвёркой из-за тугого межбуквенного интервала */
 @media (min-width:721px){
 .hero{min-height:920px}
 .hero__bg img{right:0;left:0;top:0;width:100%;height:100%;transform:scale(1.05);transform-origin:60% 60%;object-position:62% 64%}

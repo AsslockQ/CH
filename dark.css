@@ -203,8 +203,8 @@ h2 span{font-weight:300;color:rgba(200,220,245,.55)}
 .poster.is-open{flex-grow:3.4;border-color:rgba(160,195,240,.32)}
 .poster:not(.is-open):hover::before{opacity:.7}
 .poster__head{position:static;display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:100%;padding:28px;text-align:left}
-.poster__n{position:absolute;left:26px;top:22px;font-family:var(--disp);font-weight:700;font-size:clamp(52px,5.4vw,84px);letter-spacing:-.05em;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(215,230,255,.42);transition:color .4s}
-.poster.is-open .poster__n{color:var(--acc);-webkit-text-stroke:0}
+.poster__n{position:absolute;left:26px;top:22px;font-family:var(--disp);font-weight:700;font-size:clamp(52px,5.4vw,84px);letter-spacing:-.05em;line-height:1;color:rgba(215,230,255,.3);transition:color .4s}
+.poster.is-open .poster__n{color:var(--acc)}
 .poster__t{font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:-.01em;line-height:1.2}
 .poster__tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .poster__tag:empty{display:none}
@@ -508,9 +508,10 @@ h2{font-size:clamp(28px,8vw,44px)}
    Панель всегда выравнивается по верху, отступы и номер меняются плавно, поэтому заголовок едет вниз
    к своему месту одним движением, а не прыгает */
 @media (max-width:900px){
-.poster,.poster.is-open{justify-content:flex-start}
+.poster,.poster.is-open{justify-content:flex-end}
+.poster__head,.poster.is-open .poster__head{justify-content:flex-end;padding-bottom:18px}
 .poster__head,.poster.is-open .poster__head{min-height:104px;transition:padding .5s var(--ease)}
-.poster__n{top:52px;transition:color .4s,-webkit-text-stroke-width .4s,-webkit-text-stroke-color .4s,top .5s var(--ease),transform .5s var(--ease)} /* 52px = половина свёрнутой карточки (104px) */
+.poster__n{top:52px;transition:color .4s,top .5s var(--ease),transform .5s var(--ease)} /* 52px = половина свёрнутой карточки (104px) */
 .poster.is-open .poster__body{min-height:0}
 }
 /* кнопка «Получить расчёт»: симметричные отступы, текст строго по центру */

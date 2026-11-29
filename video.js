@@ -33,7 +33,10 @@
     v.src = it.dataset.src;
     v.preload = autoplay ? 'auto' : 'metadata';
     v.load();
-    tag.textContent = `Этап ${it.dataset.n} из ${items.length} · ${it.dataset.title}`;
+    tag.replaceChildren(`Этап ${it.dataset.n} из ${items.length}`);
+    const tt = document.createElement('em');
+    tt.textContent = ' · ' + it.dataset.title;
+    tag.append(tt);
     cur.textContent = '0:00';
     dur.textContent = it.dataset.dur;
     paint();

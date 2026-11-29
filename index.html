@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap&subset=cyrillic" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=8">
 <link rel="stylesheet" href="dark.css?v=9">
+<link rel="stylesheet" href="video.css?v=1">
 </head>
 <body>
 
@@ -55,7 +56,7 @@
 <!-- ============ 02 ХАРБИН ============ -->
 <section class="sec" id="about">
   <div class="wrap">
-    <div class="meta reveal"><span>02 / 09</span><i></i><span>Харбин</span></div>
+    <div class="meta reveal"><span>02 / 10</span><i></i><span>Харбин</span></div>
     <div class="sec__head reveal">
       <h2><span>Одна компания</span><br>На всём пути в Китае</h2>
       <p class="muted">Подбор, экспертиза, сервис, логистика по Китаю и экспортные документы — внутри одной команды. Вы понимаете, кто отвечает за автомобиль на каждом этапе.</p>
@@ -86,7 +87,7 @@
 <!-- ============ 03 ПРОВЕРКА ============ -->
 <section class="sec sec--grey check" id="check">
   <div class="wrap">
-    <div class="meta reveal"><span>03 / 09</span><i></i><span>проверка</span></div>
+    <div class="meta reveal"><span>03 / 10</span><i></i><span>проверка</span></div>
     <div class="sec__head sec__head--check reveal">
       <div>
         <h2><span>Три уровня</span><br>проверки до отправки</h2>
@@ -142,10 +143,74 @@
   </div>
 </section>
 
+<!-- ============ 04 ВИДЕО: ЭТАПЫ ПРОВЕРКИ ============ -->
+<section class="sec vcheck" id="video-check">
+  <div class="wrap" id="vcheck">
+    <div class="meta reveal"><span>04 / 10</span><i></i><span>видео проверки</span></div>
+    <div class="sec__head reveal">
+      <h2><span>Этапы проверки</span><br>вашего авто</h2>
+      <p class="muted">Три коротких ролика с нашей базы в Харбине: смотрите, как автомобиль проверяют до отправки.</p>
+    </div>
+
+    <div class="vgrid reveal">
+      <div class="vplayer" id="vPlayer" tabindex="0" role="group" aria-roledescription="видеоплеер" aria-label="Видео проверки">
+        <video playsinline preload="metadata" disablepictureinpicture></video>
+        <div class="vshade"></div>
+        <div class="vtag"><span id="vTag">Этап 01 из 03</span></div>
+        <button class="vbig" id="vBig" type="button" aria-label="Смотреть">
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          <svg class="i-replay" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6.5 12 11V8a5 5 0 1 1-5 5H5a7 7 0 1 0 7-8z"/></svg>
+        </button>
+        <div class="vmsg" role="alert">Не удалось загрузить видео. Обновите страницу и попробуйте ещё раз.</div>
+        <div class="vbar">
+          <div class="vseek" id="vSeek" role="slider" tabindex="0" aria-label="Перемотка" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+            <div class="vseek__track"><div class="vseek__buf"></div><div class="vseek__fill"></div><div class="vseek__dot"></div></div>
+            <div class="vseek__tip">0:00</div>
+          </div>
+          <div class="vrow">
+            <button class="vb" id="vPlay" type="button" aria-label="Смотреть">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.6-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h3.5v15H7zM13.5 4.5H17v15h-3.5z"/></svg>
+            </button>
+            <span class="vtime"><span id="vCur">0:00</span><i>/</i><span id="vDur">0:00</span></span>
+            <span class="vgap"></span>
+            <span class="vvolw">
+              <input class="vvol" id="vVol" type="range" min="0" max="1" step="0.05" value="1" aria-label="Громкость">
+              <button class="vb" id="vMute" type="button" aria-label="Выключить звук" aria-pressed="false">
+                <svg class="i-vol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15 8.5a5 5 0 0 1 0 7M17.2 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/></svg>
+                <svg class="i-mute" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </button>
+            </span>
+            <button class="vb" id="vFs" type="button" aria-label="Во весь экран">
+              <svg class="i-fs" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2H6v3zM15 4h5v5h-2V6h-3zM4 15h2v3h3v2H4zM18 15h2v5h-5v-2h3z"/></svg>
+              <svg class="i-fsx" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4V7h3V4zM15 4h2v3h3v2h-5zM4 15h5v5H7v-3H4zM15 15h5v2h-3v3h-2z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <ol class="vlist" aria-label="Ролики по этапам">
+        <li><button class="vitem" type="button" data-n="01" data-title="Проверка до бронирования" data-src="video/check-1.mp4" data-poster="video/check-1.jpg" data-dur="0:49" aria-current="true">
+          <span class="vitem__img"><img src="video/check-1.jpg" alt="" loading="lazy"><span class="vitem__dur">0:49</span><i></i></span>
+          <span><span class="vitem__n"><b>Этап 01</b><svg class="vitem__ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="vitem__t">Проверка до бронирования</span><span class="vitem__d">Видео со всех сторон, VIN, одометр и замеры ЛКП до того, как просить деньги.</span></span>
+        </button></li>
+        <li><button class="vitem" type="button" data-n="02" data-title="Независимая экспертиза" data-src="video/check-2.mp4" data-poster="video/check-2.jpg" data-dur="0:40" aria-current="false">
+          <span class="vitem__img"><img src="video/check-2.jpg" alt="" loading="lazy"><span class="vitem__dur">0:40</span><i></i></span>
+          <span><span class="vitem__n"><b>Этап 02</b><svg class="vitem__ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="vitem__t">Независимая экспертиза</span><span class="vitem__d">До 250 пунктов: кузов, двигатель, электроника, салон, следы ДТП и затопления.</span></span>
+        </button></li>
+        <li><button class="vitem" type="button" data-n="03" data-title="Финальный контроль в Харбине" data-src="video/check-3.mp4" data-poster="video/check-3.jpg" data-dur="0:29" aria-current="false">
+          <span class="vitem__img"><img src="video/check-3.jpg" alt="" loading="lazy"><span class="vitem__dur">0:29</span><i></i></span>
+          <span><span class="vitem__n"><b>Этап 03</b><svg class="vitem__ok" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span><span class="vitem__t">Финальный контроль в Харбине</span><span class="vitem__d">Сверка с отчётом, комплектация, документы, фото и видео перед отправкой.</span></span>
+        </button></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 04 ЭТАПЫ ============ -->
 <section class="sec" id="steps">
   <div class="wrap">
-    <div class="meta reveal"><span>04 / 09</span><i></i><span>этапы поставки</span></div>
+    <div class="meta reveal"><span>05 / 10</span><i></i><span>этапы поставки</span></div>
     <h2 class="reveal h2--wide"><span>От заявки до отправки</span> автомобиля — пять понятных этапов</h2>
 
     <div class="posters reveal" id="posters">
@@ -175,7 +240,7 @@
 <!-- ============ 05 КОНТЕНТ ============ -->
 <section class="sec sec--tight" id="content">
   <div class="wrap">
-    <div class="meta reveal"><span>05 / 09</span><i></i><span>контент</span></div>
+    <div class="meta reveal"><span>06 / 10</span><i></i><span>контент</span></div>
     <div class="sec__head sec__head--slider reveal">
       <h2>Машина ещё в Китае, а у вас уже есть брендированный контент</h2>
       <div class="side">
@@ -209,7 +274,7 @@
 <!-- ============ 07 РАСХОДЫ ============ -->
 <section class="sec" id="costs">
   <div class="wrap">
-    <div class="meta reveal"><span>07 / 09</span><i></i><span>прозрачные расходы</span></div>
+    <div class="meta reveal"><span>08 / 10</span><i></i><span>прозрачные расходы</span></div>
     <h2 class="reveal">Без сюрпризов: деньги, сроки и ответственность</h2>
 
     <div class="costs">
@@ -251,7 +316,7 @@
 <section class="sec sec--grey faq" id="faq">
   <div class="wrap faq__in">
     <div class="faq__l reveal">
-      <div class="meta meta--l"><span>08 / 09</span><i></i><span>вопросы</span></div>
+      <div class="meta meta--l"><span>09 / 10</span><i></i><span>вопросы</span></div>
       <h2>Частые вопросы</h2>
       <p class="muted">Не нашли ответ — напишите нам, ответим в рабочее время.</p>
     </div>
@@ -271,7 +336,7 @@
 <section class="sec sec--form" id="calc">
   <div class="wrap">
     <div class="formbox reveal">
-      <div class="meta meta--r"><span>09 / 09</span><i></i><span>расчёт</span></div>
+      <div class="meta meta--r"><span>10 / 10</span><i></i><span>расчёт</span></div>
       <div class="formbox__in">
         <div class="formbox__l">
           <h2>Рассчитайте поставку автомобиля из Китая</h2>
@@ -324,5 +389,6 @@
 
 <script src="main.js?v=7"></script>
 <script src="fx.js?v=7"></script>
+<script src="video.js?v=1" defer></script>
 </body>
 </html>

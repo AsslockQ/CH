@@ -558,3 +558,17 @@ mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 94%,transparent 10
 .b2b__in{padding-top:88px;padding-bottom:88px}
 .b2b p{margin-top:clamp(110px,17vw,190px)}
 }
+
+/* блок 06: Lixiang — кузов целиком, края кадра растворяются в фоне */
+@media (min-width:721px){
+.b2b__car{top:auto;bottom:0;
+-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%),linear-gradient(180deg,transparent 0,#000 20%);
+mask-image:linear-gradient(90deg,transparent 0,#000 26%),linear-gradient(180deg,transparent 0,#000 20%);
+-webkit-mask-composite:source-in;mask-composite:intersect}
+}
+@media (min-width:1001px){
+.b2b__car{right:0;width:78%;height:92%;object-position:46% 72%}
+}
+@media (min-width:721px) and (max-width:1000px){
+.b2b__car{right:-4%;width:70%;height:62%;object-position:46% 72%}
+}
